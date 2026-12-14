@@ -73,8 +73,8 @@
 ### 1. Clone 與安裝
 
 ```bash
-git clone https://github.com/tcliou/badminton-team-mgmt.git
-cd badminton-team-mgmt
+git clone https://github.com/tcliou/sport-badminton-team.git
+cd sport-badminton-team
 pnpm install
 ```
 
@@ -283,7 +283,7 @@ pnpm e2e              # Playwright E2E（需本機 Supabase 運行）
 本專案採用 **MIT License with Attribution**。  
 您可以自由使用、修改、再發布，但**必須**在衍生作品的文件或 About 頁面中，以可見方式標註原始專案與作者：
 
-> "Based on Badminton Team Manager by Tzu-Chiang Liou — https://github.com/tcliou/badminton-team-mgmt"
+> "Based on Badminton Team Manager by Tzu-Chiang Liou — https://github.com/tcliou/sport-badminton-team"
 
 詳見 [LICENSE](LICENSE)。
 
@@ -291,4 +291,4 @@ pnpm e2e              # Playwright E2E（需本機 Supabase 運行）
 
 ## 貢獻與回報
 
-Bug 回報與功能建議請開 [GitHub Issue](https://github.com/tcliou/badminton-team-mgmt/issues)。
+Bug 回報與功能建議請開 [GitHub Issue](https://github.com/tcliou/sport-badminton-team/issues)。
